@@ -113,6 +113,20 @@ tests/run_tests.sh <path to godot binary>
 The script runs the CLI over `tests/fixtures/` and asserts the exact set of codes per fixture.
 Optional pixel verification: `xvfb-run -a godot --path . res://tests/render_probe/verify.tscn`.
 
+## Pro: CI batch edition (US$9)
+
+The addon above is free and MIT. If you need to enforce it across several projects in CI,
+**Sprite Light Preflight Pro** adds:
+
+- scan several projects in one headless run (`--roots A B C`) with per-project summaries;
+- a baseline file (stable fingerprints) so only **new** errors or warnings fail the build;
+- SARIF 2.1.0 output for GitHub code scanning, plus one aggregated JSON report;
+- `--fail-on new|error|warning|never` with exit codes 0 / 1 / 2.
+
+It bundles the same MIT analyzer, so results match the free addon.
+
+Get the Pro addon (US$9, one-time): https://slateindex.gumroad.com/l/sprite-light-preflight-pro
+
 ## License
 
 MIT. See `LICENSE`.
