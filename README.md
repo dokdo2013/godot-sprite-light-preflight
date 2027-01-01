@@ -125,7 +125,7 @@ The addon above is free and MIT. If you need to enforce it across several projec
 
 It bundles the same MIT analyzer, so results match the free addon.
 
-Get the Pro addon (US$9, one-time, publishing shortly at our store): https://slateindex.gumroad.com/
+Get the Pro addon (US$9, one-time): https://slateindex.gumroad.com/l/sprite-light-preflight-pro
 
 ## License
 
