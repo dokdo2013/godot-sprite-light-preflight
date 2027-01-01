@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Texture2D" path="res://tests/art/hero_diffuse.png" id="1_diff"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_good"]
+diffuse_texture = ExtResource("1_diff")
+normal_texture = ExtResource("1_diff")
+
+[node name="GoodHero" type="Sprite2D"]
+texture = SubResource("CanvasTexture_good")

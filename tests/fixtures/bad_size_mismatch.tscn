@@ -1,0 +1,11 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Texture2D" path="res://tests/art/hero_diffuse.png" id="1_diff"]
+[ext_resource type="Texture2D" path="res://tests/art/hero_n_wrong.png" id="2_nwrong"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_mismatch"]
+diffuse_texture = ExtResource("1_diff")
+normal_texture = ExtResource("2_nwrong")
+
+[node name="MismatchHero" type="Sprite2D"]
+texture = SubResource("CanvasTexture_mismatch")

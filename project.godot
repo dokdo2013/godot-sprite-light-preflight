@@ -1,0 +1,13 @@
+config_version=5
+
+[application]
+config/name="sprite-light-preflight-tests"
+config/features=PackedStringArray("4.8")
+
+[display]
+window/size/viewport_width=96
+window/size/viewport_height=64
+window/size/resizable=false
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
